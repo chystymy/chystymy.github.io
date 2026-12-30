@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chystymy.github.io/sitemap.xml

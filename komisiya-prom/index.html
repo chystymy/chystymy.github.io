@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Комісія Prom для продавців за категоріями + калькулятор</title>
+<meta name="description" content="Комісія Prom за замовлення в різних категоріях, режими «Економ» і «Турбо». Калькулятор покаже, скільки ви заробите з одного продажу на Prom.">
+<link rel="canonical" href="https://chystymy.github.io/komisiya-prom/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:site_name" content="Чистими">
+<meta property="og:title" content="Комісія Prom для продавців за категоріями + калькулятор">
+<meta property="og:description" content="Комісія Prom за замовлення в різних категоріях, режими «Економ» і «Турбо». Калькулятор покаже, скільки ви заробите з одного продажу на Prom.">
+<meta property="og:url" content="https://chystymy.github.io/komisiya-prom/">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@350..800&display=swap">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Калькулятор", "item": "https://chystymy.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Комісія Prom для продавців", "item": "https://chystymy.github.io/komisiya-prom/"}]}</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="top" aria-label="Головне меню"><a class="brand" href="/">Чистими</a><a href="/">Калькулятор</a><a href="/komisiya-rozetka/">Комісія Rozetka</a><a href="/komisiya-prom/" aria-current="page">Комісія Prom</a></nav>
+<h1>Комісія Prom для продавців</h1>
+<p class="lead">Prom пише «від 4,2%», але для більшості категорій ставка між 10 і 20%. Виберіть категорію й подивіться, що залишиться вам.</p>
+<div class="desk one">
+<form id="calc">
+<div class=""><label for="price">Ціна для покупця, грн</label><input id="price" name="price" inputmode="decimal" autocomplete="off" value="" placeholder="Наприклад, 400"></div>
+<div class=""><label for="cost">Собівартість, грн</label><input id="cost" name="cost" inputmode="decimal" autocomplete="off" value="" placeholder="Наприклад, 180" aria-describedby="cost-h"><p class="hint" id="cost-h">Закупівля або виробництво</p></div>
+<div class="wide"><label for="cat-prom">Категорія на Prom</label><select id="cat-prom"><option value="">Виберіть або введіть ставку нижче</option><option value="13,1">Велосипеди, 13,1%</option><option value="11,18">Дрилі, шуруповерти, 11,18%</option><option value="13,96">Жіноча парфумерія, 13,96%</option><option value="18,86">Жіночі сукні, 18,86%</option><option value="19,31">Жіночі футболки та майки, 19,31%</option><option value="20,22">Зарядні пристрої для смартфонів та планшетів, 20,22%</option><option value="15,43">Кава, 15,43%</option><option value="15,8">Комплекти постільної білизни, 15,8%</option><option value="19,67">Конструктори, 19,67%</option><option value="8">Корми для собак, 8%</option><option value="13,27">Крем для обличчя, 13,27%</option><option value="18,53">Кросівки та кеди, 18,53%</option><option value="14,88">Лампочки, 14,88%</option><option value="19,88">Навушники та гарнітури, 19,88%</option><option value="23,53">Наручні та кишенькові годинники, 23,53%</option><option value="15">Насіння овочів, 15%</option><option value="23,65">Новорічні іграшки та прикраси, 23,65%</option><option value="5">Ноутбуки, 5%</option><option value="16">Подушки, 16%</option><option value="12,83">Роботи-пилососи, 12,83%</option><option value="7,91">Смартфони та мобільні телефони, 7,91%</option><option value="8,16">Телевізори, 8,16%</option><option value="20,19">Чоловічі футболки та майки, 20,19%</option><option value="20,29">Чохли для телефонів, 20,29%</option><option value="12,88">Шампуні для волосся, 12,88%</option><option value="5,7">Шини для легкових авто, 5,7%</option><option value="15,47">Шкільні рюкзаки та портфелі, 15,47%</option></select></div>
+<div class=""><label for="rate-prom">Комісія Prom, %</label><input id="rate-prom" name="rate-prom" inputmode="decimal" autocomplete="off" value="" placeholder="Наприклад, 15" aria-describedby="rate-prom-h"><p class="hint" id="rate-prom-h">Немає вашої? <a href="https://docs.google.com/spreadsheets/d/1mQ86nxmPTsEj23MAAu4bGn4iKtaX-yEIiKefu4SqvkA/edit" rel="noopener">Таблиця Prom</a></p></div>
+<div><label for="mode-prom">Режим на Prom</label><select id="mode-prom"><option value="economy">Економ</option><option value="normal" selected>Звичайний</option><option value="more">Більше продажів</option><option value="turbo">Турбо</option></select></div>
+<details><summary>Доставка, податок, абонплата</summary><div class="in">
+<div class=""><label for="other">Інші витрати на продаж, грн</label><input id="other" name="other" inputmode="decimal" autocomplete="off" value="" aria-describedby="other-h"><p class="hint" id="other-h">Пакування, доставка за ваш рахунок, реклама</p></div>
+<div class=""><label for="pay-prom">Приймання оплати на Prom, %</label><input id="pay-prom" name="pay-prom" inputmode="decimal" autocomplete="off" value="1,7" aria-describedby="pay-prom-h"><p class="hint" id="pay-prom-h">На рахунок 1,7%, на картку 3,5%</p></div>
+<div class=""><label for="tax">Податок з обороту, %</label><input id="tax" name="tax" inputmode="decimal" autocomplete="off" value="" aria-describedby="tax-h"><p class="hint" id="tax-h">Ваша ставка, якщо платите податок з усієї суми</p></div>
+<div class=""><label for="sales">Продажів на місяць</label><input id="sales" name="sales" inputmode="numeric" autocomplete="off" value="" aria-describedby="sales-h"><p class="hint" id="sales-h">Щоб врахувати пакет</p></div>
+<div class=""><label for="pack-prom">Пакет Prom, грн на рік</label><input id="pack-prom" name="pack-prom" inputmode="decimal" autocomplete="off" value="" aria-describedby="pack-prom-h"><p class="hint" id="pack-prom-h">Вартість вашого пакета розміщення</p></div>
+</div></details>
+</form>
+<div><div class="bills"><section class="bill" data-shop="prom" aria-label="Розрахунок для Prom"><h2>Prom</h2><dl></dl><p class="net">Чистими</p><p class="sum">—</p><p class="after"></p></section></div></div>
+</div>
+</div></header>
+<main class="wrap">
+
+<h2>Комісія Prom у популярних категоріях</h2>
+<p>Це єдина комісія, вона однакова для всіх продавців у категорії й уже містить ПДВ. Ставки взято з <a href="https://docs.google.com/spreadsheets/d/1mQ86nxmPTsEj23MAAu4bGn4iKtaX-yEIiKefu4SqvkA/edit" rel="noopener">офіційної таблиці Prom</a> 30 грудня 2026 року.</p>
+<ul class="bars"><li><span>Ноутбуки</span><i style="width:20%"></i><b>5%</b></li><li><span>Шини для легкових авто</span><i style="width:23%"></i><b>5,7%</b></li><li><span>Смартфони та мобільні телефони</span><i style="width:32%"></i><b>7,91%</b></li><li><span>Корми для собак</span><i style="width:32%"></i><b>8%</b></li><li><span>Телевізори</span><i style="width:33%"></i><b>8,16%</b></li><li><span>Дрилі, шуруповерти</span><i style="width:45%"></i><b>11,18%</b></li><li><span>Роботи-пилососи</span><i style="width:51%"></i><b>12,83%</b></li><li><span>Шампуні для волосся</span><i style="width:52%"></i><b>12,88%</b></li><li><span>Велосипеди</span><i style="width:52%"></i><b>13,1%</b></li><li><span>Крем для обличчя</span><i style="width:53%"></i><b>13,27%</b></li><li><span>Жіноча парфумерія</span><i style="width:56%"></i><b>13,96%</b></li><li><span>Лампочки</span><i style="width:60%"></i><b>14,88%</b></li><li><span>Насіння овочів</span><i style="width:60%"></i><b>15%</b></li><li><span>Кава</span><i style="width:62%"></i><b>15,43%</b></li><li><span>Шкільні рюкзаки та портфелі</span><i style="width:62%"></i><b>15,47%</b></li><li><span>Комплекти постільної білизни</span><i style="width:63%"></i><b>15,8%</b></li><li><span>Подушки</span><i style="width:64%"></i><b>16%</b></li><li><span>Кросівки та кеди</span><i style="width:74%"></i><b>18,53%</b></li><li><span>Жіночі сукні</span><i style="width:75%"></i><b>18,86%</b></li><li><span>Жіночі футболки та майки</span><i style="width:77%"></i><b>19,31%</b></li><li><span>Конструктори</span><i style="width:79%"></i><b>19,67%</b></li><li><span>Навушники та гарнітури</span><i style="width:80%"></i><b>19,88%</b></li><li><span>Чоловічі футболки та майки</span><i style="width:81%"></i><b>20,19%</b></li><li><span>Зарядні пристрої для смартфонів та планшетів</span><i style="width:81%"></i><b>20,22%</b></li><li><span>Чохли для телефонів</span><i style="width:81%"></i><b>20,29%</b></li><li><span>Наручні та кишенькові годинники</span><i style="width:94%"></i><b>23,53%</b></li><li><span>Новорічні іграшки та прикраси</span><i style="width:95%"></i><b>23,65%</b></li></ul>
+<p>Зверніть увагу на електроніку: з ноутбука Prom бере 5%, а з чохла для телефона — понад 20%.</p>
+<h2>Яка комісія трапляється найчастіше</h2>
+<p>Ми порахували ставки в 3828 категоріях таблиці, без загальних. Половина з них має комісію 14,39% або вищу. Близько 84% категорій потрапляють у проміжок від 10 до 20%.</p>
+<ul class="bars"><li><span>До 5%</span><i style="width:2%"></i><b>1%</b></li><li><span>Від 5 до 10%</span><i style="width:28%"></i><b>14%</b></li><li><span>Від 10 до 15%</span><i style="width:100%"></i><b>48%</b></li><li><span>Від 15 до 20%</span><i style="width:75%"></i><b>36%</b></li><li><span>20% і більше</span><i style="width:4%"></i><b>2%</b></li></ul>
+<p>Частки округлено. Це частка категорій, а не продажів: у ходових категоріях замовлень набагато більше, ніж у рідкісних.</p>
+<h2>Чому у вас комісія 25%</h2>
+<p>Найімовірніше, товар лежить у загальній категорії. У таблиці Prom 526 категорій зі словом «загальне» в назві, і в кожній ставка рівно 25%. Перенесіть товар у точнішу категорію: майже завжди там ставка нижча. Наприклад, у «Шини, загальне» беруть 25%, а в «Шини для легкових авто» — 5,7%.</p>
+<h2>Як режим змінює комісію</h2>
+<p>Чохол за 400 грн, єдина комісія 20,29%:</p>
+<div class="scroll"><table><thead><tr><th>Режим</th><th>Ставка</th><th>Комісія</th></tr></thead><tbody>
+<tr><td>Економ, удвічі нижча</td><td>10,15%</td><td>40,58 грн</td></tr><tr><td>Звичайний</td><td>20,29%</td><td>81,16 грн</td></tr><tr><td>Більше продажів, вища на 25%</td><td>25,36%</td><td>101,45 грн</td></tr><tr><td>Турбо, вища на 50%</td><td>30,44%</td><td>121,74 грн</td></tr></tbody></table></div>
+<p>В «Економ» товар не має пріоритету у видачі, а «Турбо» додатково списує гроші за переходи з рекламних місць. Калькулятор переходів не враховує. Доступ до режимів <a href="https://support.prom.ua/hc/ru/articles/5051005140765" rel="noopener">залежить від рівня продавця</a>.</p>
+<h2>Товари дорожчі за 10 000 грн</h2>
+<p>Повну ставку беруть лише з перших 10 000 грн. На решту діє знижена: 1% в «Економ», 2% у «Звичайному», 2,5% у «Більше продажів» і 3% у «Турбо». <a href="https://support.prom.ua/hc/uk/articles/4406016941213" rel="noopener">Приклад із довідки Prom</a>: товар за 12 000 грн із комісією 6% коштуватиме продавцю 600 + 40 = 640 грн.</p>
+<h2>Інші платежі</h2>
+<ul>
+<li><strong>Пром-оплата:</strong> <a href="https://support.prom.ua/hc/uk/articles/20256857607709" rel="noopener">1,7% з виплатою на рахунок або 3,5% на картку</a>.</li>
+<li><strong>Сайт на власному домені:</strong> <a href="https://support.prom.ua/hc/uk/articles/35163870694941" rel="noopener">10 грн за замовлення</a>, якщо покупець не скористався Пром-оплатою чи оплатою частинами.</li>
+<li><strong>Оплата за перехід:</strong> у частині категорій платять не за замовлення, а за клік по картці товару. Для них цей калькулятор не підходить.</li>
+</ul>
+
+<nav class="next" aria-label="Читайте далі"><a href="/komisiya-rozetka/">Комісія Rozetka для продавців</a><a href="/">Порівняти прибуток на Rozetka і Prom</a></nav>
+</main>
+<footer><div class="wrap">
+<p>«Чистими» — незалежний безкоштовний калькулятор. Сайт не пов'язаний із Rozetka, Prom чи RozetkaPay. Назви належать їхнім власникам.</p>
+<p>Тарифи звірено 30 грудня 2026 року. Вони можуть змінитися, тому перед рішенням перевірте свою ставку в кабінеті продавця. Розрахунок працює у вашому браузері, введені числа нікуди не надсилаються.</p>
+</div></footer>
+<script src="/assets/calc.js"></script>
+</body>
+</html>

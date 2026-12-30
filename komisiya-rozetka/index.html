@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Комісія Rozetka для продавців: тарифи й калькулятор</title>
+<meta name="description" content="Комісія Rozetka для продавців: де знайти свою ставку, як додається ПДВ, абонплата та інші витрати. Введіть ціну й дізнайтеся, скільки залишиться вам.">
+<link rel="canonical" href="https://chystymy.github.io/komisiya-rozetka/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:site_name" content="Чистими">
+<meta property="og:title" content="Комісія Rozetka для продавців: тарифи й калькулятор">
+<meta property="og:description" content="Комісія Rozetka для продавців: де знайти свою ставку, як додається ПДВ, абонплата та інші витрати. Введіть ціну й дізнайтеся, скільки залишиться вам.">
+<meta property="og:url" content="https://chystymy.github.io/komisiya-rozetka/">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@350..800&display=swap">
+<link rel="stylesheet" href="/assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Калькулятор", "item": "https://chystymy.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Комісія Rozetka для продавців", "item": "https://chystymy.github.io/komisiya-rozetka/"}]}</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="top" aria-label="Головне меню"><a class="brand" href="/">Чистими</a><a href="/">Калькулятор</a><a href="/komisiya-rozetka/" aria-current="page">Комісія Rozetka</a><a href="/komisiya-prom/">Комісія Prom</a></nav>
+<h1>Комісія Rozetka для продавців</h1>
+<p class="lead">Ставка залежить від категорії та ціни товару. До неї додається ПДВ: за комісії 10% насправді спишуть 10,8%.</p>
+<div class="desk one">
+<form id="calc">
+<div class=""><label for="price">Ціна для покупця, грн</label><input id="price" name="price" inputmode="decimal" autocomplete="off" value="" placeholder="Наприклад, 1500"></div>
+<div class=""><label for="cost">Собівартість, грн</label><input id="cost" name="cost" inputmode="decimal" autocomplete="off" value="" placeholder="Наприклад, 900" aria-describedby="cost-h"><p class="hint" id="cost-h">Закупівля або виробництво</p></div>
+<div class="wide"><label for="rate-rozetka">Комісія Rozetka, %</label><input id="rate-rozetka" name="rate-rozetka" inputmode="decimal" autocomplete="off" value="" placeholder="Наприклад, 10" aria-describedby="rate-rozetka-h"><p class="hint" id="rate-rozetka-h">Свою ставку подивіться в кабінеті: «Мій баланс» → «Комісія по товарам»</p></div>
+<details><summary>Доставка, податок, абонплата</summary><div class="in">
+<div class=""><label for="other">Інші витрати на продаж, грн</label><input id="other" name="other" inputmode="decimal" autocomplete="off" value="" aria-describedby="other-h"><p class="hint" id="other-h">Пакування, доставка за ваш рахунок, реклама</p></div>
+<div class=""><label for="pay-rozetka">Приймання оплати на Rozetka, %</label><input id="pay-rozetka" name="pay-rozetka" inputmode="decimal" autocomplete="off" value="1,7" aria-describedby="pay-rozetka-h"><p class="hint" id="pay-rozetka-h">Тариф RozetkaPay</p></div>
+<div class=""><label for="tax">Податок з обороту, %</label><input id="tax" name="tax" inputmode="decimal" autocomplete="off" value="" aria-describedby="tax-h"><p class="hint" id="tax-h">Ваша ставка, якщо платите податок з усієї суми</p></div>
+<div class=""><label for="sales">Продажів на місяць</label><input id="sales" name="sales" inputmode="numeric" autocomplete="off" value="" aria-describedby="sales-h"><p class="hint" id="sales-h">Щоб врахувати абонплату</p></div>
+</div></details>
+</form>
+<div><div class="bills"><section class="bill" data-shop="rozetka" aria-label="Розрахунок для Rozetka"><h2>Rozetka</h2><dl></dl><p class="net">Чистими</p><p class="sum">—</p><p class="after"></p></section></div></div>
+</div>
+</div></header>
+<main class="wrap">
+
+<h2>Скільки насправді спишуть за ставки 10%</h2>
+<p>Rozetka ділить комісію на дві частини: 60% — роялті за торгову марку, 40% — доступ до сайту. На другу частину нараховують ПДВ 20%. <a href="https://sellerhelp.rozetka.com.ua/p321-balance.html" rel="noopener">У довідці Rozetka</a> є приклад для товару за 1000 грн:</p>
+<div class="scroll"><table><thead><tr><th>Частина</th><th>Сума</th></tr></thead><tbody>
+<tr><td>Роялті, 60% комісії</td><td>60 грн</td></tr><tr><td>Доступ до сайту, 40% комісії</td><td>40 грн</td></tr><tr><td>ПДВ 20% від 40 грн</td><td>8 грн</td></tr><tr><td><strong>Списання з балансу</strong></td><td><strong>108 грн</strong></td></tr></tbody></table></div>
+<p>Простий спосіб порахувати: помножте свою ставку на 1,08. Комісія 15% перетворюється на 16,2%, а 20% — на 21,6%.</p>
+<h2>Де подивитися комісію для своєї категорії</h2>
+<p>Rozetka не публікує таблицю ставок у відкритому доступі. У статтях різних років трапляються діапазони, які не збігаються між собою, тому спирайтеся лише на свій кабінет.</p>
+<ul>
+<li><strong>Ви вже продаєте.</strong> Відкрийте «Мій баланс» → «Історія тарифів» і завантажте файл із чинними ставками. Комісію для доданих товарів видно в «Мій баланс» → «Комісія по товарам».</li>
+<li><strong>Ви лише плануєте.</strong> Заповніть реєстраційну форму: ставки повідомить менеджер з підключення.</li>
+</ul>
+<h3>Якщо вашої категорії у файлі немає</h3>
+<p>Тоді діє ставка категорії на рівень вище. Не вказано і там — ще вище, і так до верхнього розділу. Так це <a href="https://sellerhelp.rozetka.com.ua/p808-tariff.html" rel="noopener">пояснює Rozetka</a> на прикладі роботів-пилососів: спершу перевіряють «Роботи-пилососи», потім «Пилососи», далі «Товари для догляду за домом і одягом».</p>
+<h3>Ставка залежить і від ціни</h3>
+<p>У більшості категорій відсоток різний для дешевих і дорогих товарів. Діапазон визначають за ціною одного товару, а не всього замовлення. Тож три товари по 400 грн рахуються за ставкою для 400 грн, а не для 1200.</p>
+<h2>Що ще платить продавець</h2>
+<div class="scroll"><table><thead><tr><th>Платіж</th><th>Скільки</th></tr></thead><tbody>
+<tr><td>Абонплата, з ПДВ. Не стягується, якщо за місяць на балансі не було операцій</td><td>120 грн / міс.</td></tr>
+<tr><td>Приймання онлайн-оплати через <a href="https://rozetkapay.com/rates/" rel="noopener">RozetkaPay</a></td><td>1,7%</td></tr></tbody></table></div>
+<h2>Коли комісію повертають</h2>
+<p>Комісію списують, коли замовлення отримує статус «Замовлення виконано». За скасоване замовлення її не беруть. Повернути вже списану суму <a href="https://sellerhelp.rozetka.com.ua/p320-commission-refund.html" rel="noopener">можна у двох випадках</a>: покупець повернув товар протягом 14 днів або ви повернули йому гроші за гарантією.</p>
+<p>Стежте за статусами. Якщо замовлення автоматично перейшло у «Виконано. Минув термін обробки», повернення комісії не передбачене.</p>
+
+<nav class="next" aria-label="Читайте далі"><a href="/komisiya-prom/">Комісія Prom для продавців за категоріями</a><a href="/">Порівняти прибуток на Rozetka і Prom</a></nav>
+</main>
+<footer><div class="wrap">
+<p>«Чистими» — незалежний безкоштовний калькулятор. Сайт не пов'язаний із Rozetka, Prom чи RozetkaPay. Назви належать їхнім власникам.</p>
+<p>Тарифи звірено 30 грудня 2026 року. Вони можуть змінитися, тому перед рішенням перевірте свою ставку в кабінеті продавця. Розрахунок працює у вашому браузері, введені числа нікуди не надсилаються.</p>
+</div></footer>
+<script src="/assets/calc.js"></script>
+</body>
+</html>
